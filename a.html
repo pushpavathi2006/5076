@@ -1,0 +1,118 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Flexbox Website</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background: #fbfcfc;
+      
+    }
+
+    header {
+      background: #2563eb;
+      color: rgb(162, 237, 176);
+      padding: 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    nav {
+      display: flex;
+      gap: 20px;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+    }
+
+    .container {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 20px;
+      padding: 40px;
+    }
+
+    .card {
+      background: rgb(250, 157, 193);
+      padding: 30px;
+      width: 250px;
+      border-radius: 12px;
+      text-align: center;
+      box-shadow: 0 4px 10px #0002;
+    }
+
+    .card h2 {
+      color: #e03d99;
+      margin-bottom: 10px;
+    }
+
+    footer {
+      background: #7fc3f474;
+      color: rgb(185, 133, 245);
+      text-align: center;
+      padding: 50px;
+    }
+
+    @media (max-width: 600px) {
+      header {
+        flex-direction: column;
+        gap: 15px;
+      }
+      nav {
+        flex-wrap: wrap;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>My Website</h1>
+    <nav>
+      <a href="#">Home</a>
+      <a href="#">About</a>
+      <a href="#">Services</a>
+      <a href="#">Contact</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <div class="card">
+      <h2>HTML</h2>
+      <p>Structure of a webpage.</p>
+    </div>
+
+    <div class="card">
+      <h2>CSS</h2>
+      <p>Design and styling of a webpage.</p>
+    </div>
+
+    <div class="card">
+      <h2>Flexbox</h2>
+      <p>Flexible webpage layouts.</p>
+    </div>
+  </main>
+
+  <footer>
+    <p>© 2026 My Website</p>
+  </footer>
+
+</body>
+</html>
+
+
+
